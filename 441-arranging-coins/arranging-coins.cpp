@@ -1,8 +1,6 @@
 class Solution {
 public:
     int arrangeCoins(int n) {
-        long double N = n;
-        long double num = (sqrt(1+8*N) - 1.00)/2.00;
-        return (int)(num);
+        return (int)(sqrt(8.0 * n + 1) -1) / 2.0;
     }
 };
